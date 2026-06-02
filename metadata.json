@@ -1,0 +1,6 @@
+{
+  "name": "Painel Filarmônica",
+  "description": "Sistema completo de administração (CMS + ERP) para a Filarmônica de Metais, gerenciando pessoas, finanças, conteúdos e site institucional.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
